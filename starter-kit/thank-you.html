@@ -102,6 +102,16 @@ footer a{color:#fff;margin:0 10px}
   .browser{transform:none}
   section{padding:60px 0}
 }
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px;text-align:left}
+.fcard{display:flex;gap:18px;align-items:center;background:var(--cream,#FFF7EF);border:1.5px solid var(--line,#eadfd5);border-radius:16px;padding:14px 18px 14px 14px}
+.fcard.main{border-color:var(--or);background:#FFF1E5}
+.fcard img{width:84px;height:110px;object-fit:contain;flex:none;filter:drop-shadow(0 6px 12px rgba(0,0,0,.18))}
+.fcard b{display:block;font-family:var(--head);font-size:16px;line-height:1.3}
+.fcard span{display:block;font-size:14px;color:var(--soft);margin-top:3px}
+.fdl{display:inline-block;margin-top:10px;background:var(--black,#14110F);color:#fff;font-family:var(--head);font-weight:700;font-size:13px;text-decoration:none;border-radius:999px;padding:7px 16px}
+.fdl:hover{background:var(--or)}
+.fsub{font-family:var(--head);font-size:26px;margin-top:56px}
+@media (max-width:760px){.fgrid{grid-template-columns:1fr}.fcard img{width:70px;height:92px}}
 </style></head><body>
 
 <!-- HERO -->
@@ -111,7 +121,7 @@ footer a{color:#fff;margin:0 10px}
       <span class="eyebrow">Order confirmed</span>
       <h1>You're <span>in!</span></h1>
       <p>Thank you for getting <b>The No-Face AI Starter Kit</b>. Your guide and all 6 bonuses are ready for you.</p>
-      <a class="btn white" id="dlBtn" href="DOWNLOAD_LINK">Download my kit<small>Guide + all bonuses</small></a>
+      <a class="btn white" id="dlBtn" href="DOWNLOAD_LINK">Download everything (zip)<small>All 8 files in one zip</small></a>
       <div id="dlExtra"></div>
       <p id="dlStatus" hidden style="margin-top:14px;font-weight:600"></p>
       <div class="mailnote"><span style="font-size:24px">&#9993;</span><span><b>Check your email too.</b> Your download link is on its way. Not there in 10 minutes? Look in your spam or promotions folder.</span></div>
@@ -135,20 +145,28 @@ footer a{color:#fff;margin:0 10px}
 </section>
 
 <!-- FILES -->
-<section class="files-sec">
+<section class="files-sec" id="files">
   <div class="wrap center">
     <span class="eyebrow">What's in your download</span>
     <h2>8 files, <span class="o">170+ ready-to-use pieces</span></h2>
-    <p class="lead">Open them in this order. The numbers in the file names help.</p>
-    <div class="files" style="text-align:left">
-      <div class="file main"><div class="ic">PDF</div><div><b>1 · The No-Face AI Starter Kit Guide</b><span>The 5 steps, one at a time. Start here.</span></div></div>
-      <div class="file"><div class="ic">PDF</div><div><b>2 · Claude Prompt Pack</b><span>21 copy-and-paste prompts for every step</span></div></div>
-      <div class="file"><div class="ic">PDF</div><div><b>3 · 100 Faceless Hooks</b><span>Fill-in first lines in 9 styles</span></div></div>
-      <div class="file"><div class="ic">PDF</div><div><b>4 · 30 Ready Captions</b><span>With comment words for your automation</span></div></div>
-      <div class="file"><div class="ic">PDF</div><div><b>5 · 30 Carousel Templates</b><span>Import into Canva and make them yours</span></div></div>
-      <div class="file"><div class="ic">PDF</div><div><b>6 · 10 Product Cover Templates</b><span>Import into Canva and make them yours</span></div></div>
-      <div class="file"><div class="ic">PDF</div><div><b>7 · Comment Automation Scripts</b><span>What your automatic replies say</span></div></div>
-      <div class="file"><div class="ic">PDF</div><div><b>8 · Weekly Build Checklist</b><span>One page. Print it. Use it every week.</span></div></div>
+    <p class="lead">The zip above has everything in one go. Prefer one file at a time? <span class="dl-on" hidden>Download each one here.</span> Open them in this order.</p>
+    <div class="fgrid">
+      <div class="fcard main"><img src="images/files/1-No-Face-AI-Starter-Kit-Guide.jpg" alt="Cover of The No-Face AI Starter Kit Guide" loading="lazy"><div><b>1 · The No-Face AI Starter Kit Guide</b><span>The 5 steps, one at a time. Start here.</span><a class="fdl" data-file="kit/1-No-Face-AI-Starter-Kit-Guide.pdf" href="#" download hidden>Download PDF</a></div></div>
+      <div class="fcard"><img src="images/files/2-Claude-Prompt-Pack.jpg" alt="Cover of Claude Prompt Pack" loading="lazy"><div><b>2 · Claude Prompt Pack</b><span>21 copy-and-paste prompts for every step</span><a class="fdl" data-file="kit/2-Claude-Prompt-Pack.pdf" href="#" download hidden>Download PDF</a></div></div>
+      <div class="fcard"><img src="images/files/3-Bonus-1-100-Faceless-Hooks.jpg" alt="Cover of 100 Faceless Hooks" loading="lazy"><div><b>3 · 100 Faceless Hooks</b><span>Fill-in first lines in 9 styles</span><a class="fdl" data-file="kit/3-Bonus-1-100-Faceless-Hooks.pdf" href="#" download hidden>Download PDF</a></div></div>
+      <div class="fcard"><img src="images/files/4-Bonus-2-30-Ready-Captions.jpg" alt="Cover of 30 Ready Captions" loading="lazy"><div><b>4 · 30 Ready Captions</b><span>With comment words for your automation</span><a class="fdl" data-file="kit/4-Bonus-2-30-Ready-Captions.pdf" href="#" download hidden>Download PDF</a></div></div>
+      <div class="fcard"><img src="images/files/5-Bonus-3-30-Carousel-Templates.jpg" alt="Cover of 30 Carousel Templates" loading="lazy"><div><b>5 · 30 Carousel Templates</b><span>Import into Canva and make them yours</span><a class="fdl" data-file="kit/5-Bonus-3-30-Carousel-Templates.pdf" href="#" download hidden>Download PDF</a></div></div>
+      <div class="fcard"><img src="images/files/6-Bonus-4-10-Product-Cover-Templates.jpg" alt="Cover of 10 Product Cover Templates" loading="lazy"><div><b>6 · 10 Product Cover Templates</b><span>Import into Canva and make them yours</span><a class="fdl" data-file="kit/6-Bonus-4-10-Product-Cover-Templates.pdf" href="#" download hidden>Download PDF</a></div></div>
+      <div class="fcard"><img src="images/files/7-Bonus-5-Comment-Automation-Scripts.jpg" alt="Cover of Comment Automation Scripts" loading="lazy"><div><b>7 · Comment Automation Scripts</b><span>What your automatic replies say</span><a class="fdl" data-file="kit/7-Bonus-5-Comment-Automation-Scripts.pdf" href="#" download hidden>Download PDF</a></div></div>
+      <div class="fcard"><img src="images/files/8-Bonus-6-Weekly-Build-Checklist.jpg" alt="Cover of Weekly Build Checklist" loading="lazy"><div><b>8 · Weekly Build Checklist</b><span>One page. Print it. Use it every week.</span><a class="fdl" data-file="kit/8-Bonus-6-Weekly-Build-Checklist.pdf" href="#" download hidden>Download PDF</a></div></div>
+    </div>
+    <div id="resellFiles" hidden>
+      <h3 class="fsub">Your resell package</h3>
+      <p class="lead" style="margin-top:6px">Your sales page, editable kit files and mockup are in the resell zip. These two PDFs are the place to start.</p>
+      <div class="fgrid">
+      <div class="fcard main"><img src="images/files/0-START-HERE.jpg" alt="Cover of Start Here" loading="lazy"><div><b>Start Here</b><span>How to make the kit yours with Claude. Read it first.</span><a class="fdl" data-file="resell/0-START-HERE.pdf" href="#" download hidden>Download PDF</a></div></div>
+      <div class="fcard"><img src="images/files/1-RESELL-LICENSE.jpg" alt="Cover of Resell Rights License" loading="lazy"><div><b>Resell Rights License</b><span>What you can and can't do when you sell the kit.</span><a class="fdl" data-file="resell/1-RESELL-LICENSE.pdf" href="#" download hidden>Download PDF</a></div></div>
+      </div>
     </div>
   </div>
 </section>
@@ -240,6 +258,14 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp
     btn.href=d.downloadUrl; btn.setAttribute('download',''); btn.style.display='';
     if(product==='starterKitResellAddon'){btn.innerHTML='Download my resell package<small>Sales page, mockup, license</small>';}
     status.hidden=true;
+    var base=d.downloadUrl.slice(0,d.downloadUrl.lastIndexOf('/')+1);
+    var isResell=(d.extras||[]).length>0||product==='starterKitResellAddon';
+    var showKit=product!=='starterKitResellAddon';
+    document.querySelectorAll('.fdl').forEach(function(a){
+      var f=a.getAttribute('data-file'); if(f.indexOf('kit/')===0&&!showKit)return; if(f.indexOf('resell/')===0&&!isResell)return;
+      a.href=base+f; a.hidden=false;});
+    if(showKit){document.querySelectorAll('.dl-on').forEach(function(s){s.hidden=false;});}
+    if(isResell){document.getElementById('resellFiles').hidden=false;}
     extra.innerHTML=(d.extras||[]).map(function(x){return '<a class="btn white" style="margin-top:12px" href="'+esc(x.url)+'" download>'+esc(x.label)+'</a>';}).join('');
     if((d.extras||[]).length||product==='starterKitResellAddon'){var o=document.getElementById('resellOffer');if(o)o.style.display='none';}
   }).catch(function(){status.textContent='Something went wrong confirming your payment.'+help;});
