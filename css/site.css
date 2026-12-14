@@ -244,3 +244,10 @@ section.doors[data-split="club"]{padding-bottom:90px}
 .stats b{font-size:54px;line-height:1.05;font-weight:500;color:var(--gold-bright);text-shadow:0 0 22px rgba(224,184,90,.35)}
 .stats span{display:block;margin-top:8px;font-size:15px;font-weight:600;letter-spacing:.02em;color:var(--cream);opacity:.92}
 @media(max-width:600px){.stats b{font-size:44px}.stats>div{padding:18px 16px 14px}}
+
+/* Starter Kit button in the top menu: shown on computer and phone */
+nav ul{align-items:center}
+nav ul li.nav-kit a{background:var(--gold);color:#0B0A08;opacity:1;font-weight:600;padding:8px 16px;border-radius:999px;white-space:nowrap}
+nav ul li.nav-kit a:hover{color:#0B0A08;filter:brightness(1.08)}
+@media(max-width:860px){nav ul.has-kit{display:flex}nav ul.has-kit li{display:none}nav ul.has-kit li.nav-kit{display:block}}
+@media(max-width:380px){nav:has(ul.has-kit) .brand span{font-size:17px}nav:has(ul.has-kit) .brand{gap:9px}nav ul li.nav-kit a{padding:7px 13px;font-size:13px}}
