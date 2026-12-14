@@ -99,6 +99,18 @@ p+p{margin-top:14px}
 .story-photo{position:relative;max-width:380px}
 .story-photo::before{content:"";position:absolute;inset:26px -26px -26px 26px;background:var(--or);border-radius:28px}
 .story-photo img{position:relative;display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;box-shadow:0 20px 40px rgba(0,0,0,.2)}
+.flip{position:relative;perspective:1400px;cursor:pointer;outline:none}
+.flip-in{position:relative;transition:transform .8s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.flip:hover .flip-in,.flip.on .flip-in,.flip:focus-visible .flip-in{transform:rotateY(180deg)}
+.flip-face{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.story-photo .flip-back{position:absolute;inset:0;height:100%;transform:rotateY(180deg)}
+@media(max-width:700px){.clone-note{right:0;top:-48px}.clone-note span{font-size:30px}}
+.flip-hint{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);background:rgba(14,12,10,.78);color:#fff;font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px;white-space:nowrap;transition:opacity .3s;z-index:2}
+.flip:hover .flip-hint,.flip.on .flip-hint{opacity:0}
+.clone-note{position:absolute;right:-40px;top:-58px;display:flex;align-items:flex-end;gap:4px;opacity:0;transition:opacity .4s .35s;pointer-events:none;z-index:3}
+.clone-note span{color:var(--or);font-size:36px;line-height:1;margin:0;white-space:nowrap;transform:rotate(-4deg)}
+.clone-note svg{width:62px;height:62px;color:var(--or);margin-bottom:-26px}
+.flip:hover .clone-note,.flip.on .clone-note{opacity:1}
 .hand{font-family:"Caveat",cursive;font-size:50px;color:var(--or);line-height:1;display:block;margin-bottom:8px;transform:rotate(-3deg);transform-origin:left}
 .story h2{font-size:clamp(26px,3.2vw,36px)}
 .story .gold{color:var(--or);font-weight:700}
@@ -603,7 +615,14 @@ body.sale-over .resell-price b.ended,body.sale-over .btn small.ended{display:inl
 <!-- ================= STORY ================= -->
 <section>
   <div class="wrap story">
-    <div class="story-photo"><img src="images/freedom-hoodie.jpg" alt="Josée from behind, wearing a FREEDOM hoodie, sitting on a dock by a lake"></div>
+    <div class="story-photo flip" tabindex="0" role="button" aria-label="Flip the photo to see my AI clone avatar" onclick="this.classList.toggle('on')">
+      <div class="clone-note"><span class="hand">This is my AI clone avatar</span><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M50 6C46 30 34 44 12 52"/><path d="M12 52l12-1M12 52l6-10"/></svg></div>
+      <div class="flip-in">
+        <img class="flip-face" src="images/freedom-hoodie.jpg" alt="Josée from behind, wearing a FREEDOM hoodie, sitting on a dock by a lake">
+        <img class="flip-face flip-back" src="images/ai-clone.jpg" alt="Josée's AI clone avatar, smiling, in an orange hoodie on a dock">
+      </div>
+      <span class="flip-hint">Hover or tap to meet my AI clone ↻</span>
+    </div>
     <div>
       <span class="hand">Hi, I'm Josée</span>
       <h2>I haven't had a job in <span class="o">over 17 years.</span></h2>
@@ -611,6 +630,7 @@ body.sale-over .resell-price b.ended,body.sale-over .btn small.ended{display:inl
       <p>So I built my own digital products and affiliate offers, and that finally worked. <strong>Over 30,000 products sold</strong>, a top 3% affiliate, and a Facebook community of 140K.</p>
       <p>Then I opened a digital marketing agency and ran it for seven years on <strong>80-hour weeks.</strong> My body said stop. I burned out, collapsed and ended up in the ICU. I shut the agency down.</p>
       <p>I rebuilt quietly, <strong>with no face on camera and no staff.</strong></p>
+      <p>The smiling woman in my videos? <strong>That's my AI clone avatar.</strong> I write the words, AI makes the video. I don't need to be on camera, and neither do you.</p>
       <p class="gold">Instead, I built thirteen AI helpers that do the work.</p>
       <p>Now the business no longer depends on me for every task. It's the best work life I've had. This kit is the first step of that system, made simple for someone starting today.</p>
     </div>
