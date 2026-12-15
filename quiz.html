@@ -8,7 +8,7 @@
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/site.css?v=menu1">
 <style>
 .quiz-wrap{max-width:720px;margin:0 auto;padding:64px 24px 96px;min-height:70vh}
 .progress{height:4px;background:var(--line-dark);border-radius:4px;margin-bottom:44px;overflow:hidden}
@@ -32,7 +32,24 @@
     <li><a href="index.html#story" target="_blank" rel="noopener">My story</a></li>
     <li><a href="club.html" target="_blank" rel="noopener">The Club</a></li>
   </ul>
+  <button class="burger" type="button" aria-label="Open the menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button>
+</div>
+<div class="mnav" id="mnav">
+  <a href="starter-kit/" target="_blank" rel="noopener">Starter Kit</a>
+  <a href="index.html#doors" target="_blank" rel="noopener">The products</a>
+  <a href="index.html#story" target="_blank" rel="noopener">My story</a>
+  <a href="challenge.html" target="_blank" rel="noopener">Free challenge</a>
+  <a href="free-guide.html" target="_blank" rel="noopener">Free guide</a>
+  <a href="club.html" target="_blank" rel="noopener">The Club</a>
 </div></nav>
+<script>
+(function(){var n=document.querySelector('nav'),b=n.querySelector('.burger');
+function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close the menu':'Open the menu')}
+b.addEventListener('click',function(){set(!n.classList.contains('open'))});
+n.querySelectorAll('.mnav a').forEach(function(a){a.addEventListener('click',function(){set(false)})});
+document.addEventListener('click',function(e){if(!n.contains(e.target))set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();
+</script>
 
 <main class="quiz-wrap">
   <div id="quiz">

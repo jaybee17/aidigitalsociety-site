@@ -12,7 +12,7 @@
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/site.css?v=menu1">
 <style>
 :root{--orange:#C8562A;--paper:#FBF7EC}
 .fg-form{margin-top:26px;max-width:520px}
@@ -123,7 +123,23 @@ section.dark{background:var(--black);color:var(--cream);padding:78px 0}
     <li><a href="challenge.html" target="_blank" rel="noopener">Free challenge</a></li>
     <li><a href="free-guide.html" target="_blank" rel="noopener">Free guide</a></li>
   </ul>
+  <button class="burger" type="button" aria-label="Open the menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button>
+</div>
+<div class="mnav" id="mnav">
+  <a href="starter-kit/" target="_blank" rel="noopener">Starter Kit</a>
+  <a href="index.html#doors" target="_blank" rel="noopener">The products</a>
+  <a href="index.html#story" target="_blank" rel="noopener">My story</a>
+  <a href="challenge.html" target="_blank" rel="noopener">Free challenge</a>
+  <a href="free-guide.html" target="_blank" rel="noopener">Free guide</a>
 </div></nav>
+<script>
+(function(){var n=document.querySelector('nav'),b=n.querySelector('.burger');
+function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close the menu':'Open the menu')}
+b.addEventListener('click',function(){set(!n.classList.contains('open'))});
+n.querySelectorAll('.mnav a').forEach(function(a){a.addEventListener('click',function(){set(false)})});
+document.addEventListener('click',function(e){if(!n.contains(e.target))set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();
+</script>
 
 <header class="hero phero"><div class="wrap">
   <div>
