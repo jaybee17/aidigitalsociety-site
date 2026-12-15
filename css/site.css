@@ -251,3 +251,18 @@ nav ul li.nav-kit a{background:var(--gold);color:#0B0A08;opacity:1;font-weight:6
 nav ul li.nav-kit a:hover{color:#0B0A08;filter:brightness(1.08)}
 @media(max-width:860px){nav ul.has-kit{display:flex}nav ul.has-kit li{display:none}nav ul.has-kit li.nav-kit{display:block}}
 @media(max-width:380px){nav:has(ul.has-kit) .brand span{font-size:17px}nav:has(ul.has-kit) .brand{gap:9px}nav ul li.nav-kit a{padding:7px 13px;font-size:13px}}
+/* phone menu (homepage) */
+.burger,.mnav{display:none}
+@media(max-width:860px){
+  nav .burger{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:44px;height:44px;margin-left:8px;background:none;border:1px solid rgba(255,255,255,.22);border-radius:12px;cursor:pointer;flex:none;padding:0}
+  .burger i{display:block;width:20px;height:2px;border-radius:2px;background:var(--cream);transition:transform .2s,opacity .2s}
+  nav.open .burger i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  nav.open .burger i:nth-child(2){opacity:0}
+  nav.open .burger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  nav .wrap:has(.burger) ul.has-kit{margin-left:auto}
+  nav.open .mnav{display:block;position:absolute;left:0;right:0;top:100%;background:#0B0A08;border-bottom:1px solid var(--line-dark);box-shadow:0 24px 40px rgba(0,0,0,.5);padding:6px 24px 16px}
+  .mnav a{display:block;padding:16px 4px;font-size:18px;color:var(--cream);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.09)}
+  .mnav a:last-child{border-bottom:0}
+  .mnav a:first-child{color:var(--gold);font-weight:600}
+}
+@media(max-width:430px){nav:has(.burger) .brand span{font-size:16px;line-height:1.15}nav:has(.burger) .brand{gap:8px}}
