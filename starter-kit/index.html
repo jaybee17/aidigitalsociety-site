@@ -140,6 +140,16 @@ p+p{margin-top:14px}
 .ticks.x li::after{left:7px;top:21px;width:10px;height:2.5px;border:0;background:#fff;transform:none}
 
 /* ================= INSIDE ================= */
+.nl-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}
+.nl{background:#fff;border:1px solid #F1DCCB;border-radius:26px;padding:30px 30px 26px;box-shadow:0 14px 34px rgba(46,22,8,.07)}
+.nl .tag{display:inline-block;background:var(--or-l);color:var(--or-d);font-family:var(--head);font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.nl h3{font-family:var(--head);font-size:26px;margin:14px 0 6px}
+.nl p{margin:0 0 14px;color:var(--soft)}
+.nl ol{margin:0 0 20px;padding-left:22px}.nl li{margin:6px 0}
+.nl a.tool{display:inline-block;background:var(--black);color:#fff;text-decoration:none;font-family:var(--head);font-weight:800;font-size:15px;padding:12px 22px;border-radius:999px}
+.nl a.tool:hover{background:var(--or-d)}
+.nl-note{text-align:center;font-size:13px;color:var(--soft);margin-top:22px}
+@media(max-width:800px){.nl-grid{grid-template-columns:1fr}}
 .inside{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .nums{list-style:none;counter-reset:n;margin:24px 0 30px}
 .nums li{counter-increment:n;display:flex;gap:16px;align-items:flex-start;padding:10px 0;font-size:17.5px;border-bottom:1px dashed #EBD3BE}
@@ -188,8 +198,24 @@ p+p{margin-top:14px}
 
 /* ================= STACK ================= */
 .stack-wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:0;background:#fff;border-radius:32px;overflow:hidden;box-shadow:0 30px 70px rgba(60,20,0,.3)}
-.stack-img{background:radial-gradient(circle at 50% 55%,#FFE3CA,#FFF7EF 70%);display:flex;align-items:center;padding:30px 10px}
-.stack-img img{display:block;width:100%}
+.stack-img{background:radial-gradient(circle at 50% 35%,#FFE3CA,#FFF7EF 70%);display:flex;flex-direction:column;justify-content:center;gap:30px;padding:48px 34px 44px}
+.stack-head{text-align:center}.stack-head .eyebrow{margin-bottom:8px}
+.stack-head h3{font-family:var(--head);font-size:30px;line-height:1.15;margin:0;color:var(--ink)}.stack-head h3 span{color:var(--or)}
+.stack-chips{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stack-chips div{background:#fff;border:1px solid #F1DCCB;border-radius:18px;padding:22px 20px 20px;box-shadow:0 8px 20px rgba(60,20,0,.06)}
+.stack-chips b{display:block;font-family:var(--head);font-size:38px;line-height:1;color:var(--or);margin-bottom:6px}
+.stack-chips span{display:block;font-family:var(--head);font-weight:700;font-size:15px;line-height:1.3;color:var(--ink)}
+.stack-170{background:#fff;border:1px solid #F1DCCB;border-radius:22px;padding:22px 22px 18px;box-shadow:0 10px 24px rgba(60,20,0,.07)}
+.stack-170 .big{display:flex;align-items:center;gap:16px;justify-content:center}
+.stack-170 .big b{font-family:var(--head);font-size:64px;line-height:1;color:var(--or)}
+.stack-170 .big span{font-family:var(--head);font-weight:800;font-size:21px;line-height:1.2;color:var(--ink)}
+.stack-170 .big small{display:block;font-weight:600;font-size:14px;color:var(--soft);margin-top:4px}
+.stack-170 .row{display:grid;grid-template-columns:repeat(4,1fr);margin-top:16px;border-top:1px dashed #EBD3BF;padding-top:14px;text-align:center;font-family:var(--head);font-weight:700;font-size:13px;color:var(--brown)}
+.stack-170 .row div+div{border-left:1px solid #F1DCCB}
+.stack-170 .row b{display:block;font-size:24px;color:var(--ink);line-height:1.1}
+.stack-trust{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 22px;font-family:var(--head);font-weight:700;font-size:14px;color:var(--brown)}
+.stack-chips small{display:block;font-size:13px;color:var(--soft);margin-top:3px;line-height:1.35}
+.stack-img img{display:block;width:112%;margin:0 -6%}
 .stack-list{padding:42px 40px;color:var(--ink)}
 .stack-list h2{font-size:32px;margin-bottom:14px}
 .stack-list .ticks li{font-size:16px;padding:6px 0 6px 36px}
@@ -630,7 +656,7 @@ body.sale-over .resell-price b.ended,body.sale-over .btn small.ended{display:inl
       <p>So I built my own digital products and affiliate offers, and that finally worked. <strong>Over 30,000 products sold</strong>, a top 3% affiliate, and a Facebook community of 140K.</p>
       <p>Then I opened a digital marketing agency and ran it for seven years on <strong>80-hour weeks.</strong> My body said stop. I burned out, collapsed and ended up in the ICU. I shut the agency down.</p>
       <p>I rebuilt quietly, <strong>with no face on camera and no staff.</strong></p>
-      <p>The smiling woman in my videos? <strong>That's my AI clone avatar.</strong> I write the words, AI makes the video. I don't need to be on camera, and neither do you.</p>
+      <p>The smiling woman in my videos? <strong>That's my AI clone avatar.</strong> I write the words, AI makes the video. I don't need to be on camera, and neither do you. <strong>In the kit, I show you how to create yours too.</strong></p>
       <p class="gold">Instead, I built thirteen AI helpers that do the work.</p>
       <p>Now the business no longer depends on me for every task. It's the best work life I've had. This kit is the first step of that system, made simple for someone starting today.</p>
     </div>
@@ -772,6 +798,7 @@ body.sale-over .resell-price b.ended,body.sale-over .btn small.ended{display:inl
         <li>Open a simple store and test it before you share it</li>
         <li>Set up a comment automation that sends your link for you</li>
         <li>Build a week of faceless posts in one session</li>
+        <li>Ready for the next level? Create your own AI clone and schedule your whole week in one go</li>
       </ol>
       <a class="btn" href="#order">Get the Starter Kit</a>
     </div>
@@ -781,6 +808,7 @@ body.sale-over .resell-price b.ended,body.sale-over .btn small.ended{display:inl
     </div>
   </div>
 </section>
+
 
 <!-- ================= REVIEWS ================= -->
 <section class="rv-strip"><div class="wrap"><div class="pair">
@@ -869,13 +897,22 @@ body.sale-over .resell-price b.ended,body.sale-over .btn small.ended{display:inl
   <div class="wm">ALL OF IT</div>
   <div class="wrap">
     <div class="stack-wrap">
-      <div class="stack-img"><img src="images/bundle-mockup.png" alt="Everything in The No-Face AI Starter Kit"></div>
+      <div class="stack-img">
+        <div class="stack-head"><span class="eyebrow">The No-Face AI Starter Kit</span><h3>Your first digital product,<br><span>without showing your face</span></h3></div>
+        <img src="images/bundle-mockup.png" alt="Everything in The No-Face AI Starter Kit">
+        <div class="stack-170">
+          <div class="big"><b>170+</b><span>ready-to-use templates<small>Copy, paste, post. No blank page.</small></span></div>
+          <div class="row"><div><b>100</b>Hooks</div><div><b>30</b>Captions</div><div><b>30</b>Carousels</div><div><b>10</b>Covers</div></div>
+        </div>
+        <div class="stack-trust"><span>&#9889; Instant download</span><span>&#9993; Sent by email</span><span>&#128274; Secure checkout by Stripe</span></div>
+      </div>
       <div class="stack-list">
         <span class="eyebrow">Here's what you get</span>
         <h2>Everything to start, <span class="o">no face needed</span></h2>
         <ul class="ticks">
           <li><span>The No-Face AI Starter Kit guide (PDF)</span><em class="val">$37</em></li>
           <li><span>Claude prompts for every step</span><em class="val inc2">Included</em></li>
+          <li><span>Next level: create your AI clone + schedule your whole week</span><em class="val inc2">Included</em></li>
           <li><span>100 Faceless Hooks</span><em class="val ex">Exclusive bonus</em></li>
           <li><span>30 Ready Captions</span><em class="val ex">Exclusive bonus</em></li>
           <li><span>30 Carousel Templates</span><em class="val ex">Exclusive bonus</em></li>
@@ -884,7 +921,6 @@ body.sale-over .resell-price b.ended,body.sale-over .btn small.ended{display:inl
           <li><span>The Weekly Build Checklist</span><em class="val ex">Exclusive bonus</em></li>
         </ul>
         <div class="vtotal"><span>6 exclusive bonuses</span><em>Only inside this kit</em></div>
-        <div class="pieces"><b>170+</b><span>ready-to-use pieces for $9<small>100 hooks, 30 captions, 30 carousels, 10 covers, plus the guide, prompts, scripts and checklist. That's about 5 cents a piece.</small></span></div>
         <div class="today during"><b>$9</b><span><span class="was">$37</span> launch price, one time</span></div>
         <p class="vnote">The bonuses are not sold anywhere else. You only get them with the Starter Kit.</p>
         <a class="btn" href="#order">Get the Starter Kit<small>Instant download by email</small></a>
@@ -963,11 +999,11 @@ body.sale-over .resell-price b.ended,body.sale-over .btn small.ended{display:inl
     <details><summary>I've never used AI. Can I follow this?</summary><p>Yes. It starts at the very first step and explains the words nobody explains.</p></details>
     <details><summary>Do I need a product already?</summary><p>No. Step 1 helps you pick and make one simple product. If you already have one you have the rights to sell, you can start with it.</p></details>
     <details><summary>Do I need followers?</summary><p>No. You build your page as you go. Growing takes time, and the kit shows you how to post steadily.</p></details>
-    <details><summary>What tools do I need? Are they free?</summary><p>Free to start: Claude, Canva, and a free scheduler such as Meta Business Suite. Some store and comment-automation tools may cost money. The guide tells you clearly which is which.</p></details>
+    <details><summary>What tools do I need? Are they free?</summary><p>Free to start: Claude, Canva, and a free scheduler such as Meta Business Suite. Some store and comment-automation tools may cost money. The optional next level tools (Higgsfield for your AI clone, Blotato for scheduling) are paid. The guide tells you clearly which is which.</p></details>
     <details><summary>How much time does it take?</summary><p>Plan for a few hours to set up, then one working session a week.</p></details>
     <details><summary>Will I make money with this?</summary><p>I don't promise that, and nobody honest can. This kit teaches a method and gives you the tools. What happens next depends on your product, your posts, your time and many things outside anyone's control.</p></details>
     <details><summary>What is your refund policy?</summary><p>This is a digital product. You get it the moment you buy, so all sales are final and there are no refunds. But no refunds doesn't mean no help: if your download doesn't arrive, a link doesn't open, or you were charged twice by mistake, reply to your receipt email and I'll make it right. <a href="/refunds.html">Read the full refund policy</a>.</p></details>
-    <details><summary>Can I use an AI avatar instead of my face?</summary><p>Yes. An AI avatar is a digital clone of you that talks in your videos, so you never film yourself. I use one too. You can also stay 100% faceless with pictures and text posts only. Both ways work, and you choose. If you use an avatar, label your videos as AI-made when the platform asks.</p></details>
+    <details><summary>Can I use an AI avatar instead of my face?</summary><p>Yes. An AI avatar is a digital clone of you that talks in your videos, so you never film yourself. I use one too, and the guide shows you how to make yours with Higgsfield. You can also stay 100% faceless with pictures and text posts only. Both ways work, and you choose. If you use an avatar, label your videos as AI-made when the platform asks.</p></details>
     <details><summary>Why is it only $9?</summary><p>It's my launch price. I want honest feedback and reviews from my first buyers, so I'm making it easy to say yes. Later, the price will go up to $37.</p></details>
     <details><summary>What are resell rights?</summary><p>It's an optional upgrade at checkout. You get the right to sell the kit as your own product, plus this sales page and the mockups, ready to rebrand with Claude. The rules are listed on this page.</p></details>
     <details><summary>Do I need tech skills to rebrand the sales page?</summary><p>No. You drag the files into Claude and tell it your name, your colors and your photos. Claude makes the changes with you. Putting the page online takes a few simple steps, and the guide shows you how.</p></details>
