@@ -81,7 +81,7 @@ p+p{margin-top:14px}
 
 /* promo video */
 .promo{padding:70px 0 0;position:relative;z-index:1}
-.promo-box{position:relative;max-width:1000px;margin:0 auto;border-radius:22px;overflow:hidden;background:#0d0c0b;border:4px solid #fff;box-shadow:0 24px 60px rgba(46,21,8,.28);aspect-ratio:16/9}
+.promo-box{position:relative;max-width:1000px;margin:28px auto 0;border-radius:22px;overflow:hidden;background:#0d0c0b;border:4px solid #fff;box-shadow:0 24px 60px rgba(46,21,8,.28);aspect-ratio:16/9}
 .promo-box video{display:block;width:100%;height:100%;object-fit:cover}
 .promo-play{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;display:flex;align-items:flex-end;justify-content:flex-start;padding:0 0 5.5% 5.5%}
 .promo-play span{width:104px;height:104px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 40px rgba(0,0,0,.4);animation:promoPulse 2s ease-in-out infinite}
@@ -614,7 +614,9 @@ body.sale-over .resell-price b.ended,body.sale-over .btn small.ended{display:inl
 
 <!-- ================= PROMO VIDEO ================= -->
 <section class="promo">
-  <div class="wrap">
+  <div class="wrap center">
+    <span class="eyebrow">Press play &middot; 74 seconds</span>
+    <h2><span class="lt">Take a peek</span> <span class="pill or">inside the kit</span></h2>
     <div class="promo-box">
       <video id="promoVid" preload="none" playsinline poster="video/starter-kit-promo-poster.jpg" src="video/starter-kit-promo.mp4"></video>
       <button class="promo-play" id="promoPlay" type="button" aria-label="Play the Starter Kit video"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5v19l16-9.5z"/></svg></span></button>
