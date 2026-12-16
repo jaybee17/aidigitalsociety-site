@@ -79,6 +79,17 @@ p+p{margin-top:14px}
 .price-badge small{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
 .price-badge b{font-size:38px;font-weight:900;line-height:1;color:var(--gold)}
 
+/* promo video */
+.promo{padding:70px 0 0;position:relative;z-index:1}
+.promo-box{position:relative;max-width:1000px;margin:0 auto;border-radius:22px;overflow:hidden;background:#0d0c0b;border:4px solid #fff;box-shadow:0 24px 60px rgba(46,21,8,.28);aspect-ratio:16/9}
+.promo-box video{display:block;width:100%;height:100%;object-fit:cover}
+.promo-play{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;display:flex;align-items:flex-end;justify-content:flex-start;padding:0 0 5.5% 5.5%}
+.promo-play span{width:104px;height:104px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 40px rgba(0,0,0,.4);animation:promoPulse 2s ease-in-out infinite}
+.promo-play svg{width:42px;height:42px;margin-left:8px;fill:#ef6a1b}
+.promo-play[hidden]{display:none}
+@keyframes promoPulse{50%{transform:scale(1.08)}}
+@media(max-width:700px){.promo{padding-top:44px}.promo-box{border-radius:14px;border-width:3px}.promo-play span{width:50px;height:50px}.promo-play svg{width:21px;height:21px;margin-left:4px}}
+@media(prefers-reduced-motion:reduce){.promo-play span{animation:none}}
 .hero-bar{background:var(--brown);color:#fff}
 .hero-bar .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px;font-family:var(--head);font-weight:600;font-size:14.5px}
 .hero-bar span{display:flex;align-items:center;gap:10px}
@@ -600,6 +611,21 @@ body.sale-over .resell-price b.ended,body.sale-over .btn small.ended{display:inl
     <span>No camera needed</span><span>Step-by-step for beginners</span><span>Claude prompts for every step</span><span>One session a week</span>
   </div></div>
 </section>
+
+<!-- ================= PROMO VIDEO ================= -->
+<section class="promo">
+  <div class="wrap">
+    <div class="promo-box">
+      <video id="promoVid" preload="none" playsinline poster="video/starter-kit-promo-poster.jpg" src="video/starter-kit-promo.mp4"></video>
+      <button class="promo-play" id="promoPlay" type="button" aria-label="Play the Starter Kit video"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5v19l16-9.5z"/></svg></span></button>
+    </div>
+  </div>
+</section>
+<script>
+(function(){var v=document.getElementById('promoVid'),b=document.getElementById('promoPlay');
+b.addEventListener('click',function(){b.hidden=true;v.controls=true;v.play();});
+v.addEventListener('ended',function(){v.controls=false;v.load();b.hidden=false;});})();
+</script>
 
 <!-- ================= SHOWCASE ================= -->
 <section class="showcase">
